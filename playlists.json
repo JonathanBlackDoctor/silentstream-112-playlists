@@ -1,6 +1,6 @@
 {
   "room": "m112",
-  "updatedAtUtc": "2026-11-27T21:57:37.704Z",
+  "updatedAtUtc": "2026-11-28T20:54:47.017Z",
   "items": [
     {
       "date": "2026-11-27",
@@ -101,11 +101,6 @@
       "date": "2026-11-02",
       "status": "ready",
       "url": "https://www.youtube.com/playlist?list=PLQFn2ZqnZscE"
-    },
-    {
-      "date": "2026-10-30",
-      "status": "ready",
-      "url": "https://www.youtube.com/playlist?list=PLVxofyPlf-GA"
     }
   ]
 }
