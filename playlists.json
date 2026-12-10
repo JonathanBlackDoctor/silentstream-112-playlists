@@ -1,7 +1,12 @@
 {
   "room": "m112",
-  "updatedAtUtc": "2026-12-10T03:00:35.735Z",
+  "updatedAtUtc": "2026-12-10T18:07:46.316Z",
   "items": [
+    {
+      "date": "2026-12-11",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLG2aZxk_1rmM"
+    },
     {
       "date": "2026-12-10",
       "status": "ready",
@@ -106,11 +111,6 @@
       "date": "2026-11-12",
       "status": "ready",
       "url": "https://www.youtube.com/playlist?list=PLXJeONviwUXw"
-    },
-    {
-      "date": "2026-11-11",
-      "status": "ready",
-      "url": "https://www.youtube.com/playlist?list=PLeLtUvnpy6Sc"
     }
   ]
 }
