@@ -1,6 +1,6 @@
 {
   "room": "m112",
-  "updatedAtUtc": "2026-12-18T16:14:38.327Z",
+  "updatedAtUtc": "2026-12-19T06:21:23.239Z",
   "items": [
     {
       "date": "2026-12-18",
@@ -106,6 +106,291 @@
       "date": "2026-11-20",
       "status": "ready",
       "url": "https://www.youtube.com/playlist?list=PLVsbJ-N-bZrU"
+    },
+    {
+      "date": "2026-11-19",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLL_tToA3rJwk"
+    },
+    {
+      "date": "2026-11-18",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLE-GuPACL28w"
+    },
+    {
+      "date": "2026-11-17",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLTQXYAn9JYP0"
+    },
+    {
+      "date": "2026-11-16",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLK9VSANg-6ZA"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLHS2KdAoqp6k"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLXJeONviwUXw"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLeLtUvnpy6Sc"
+    },
+    {
+      "date": "2026-11-10",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLdDuZw3Y9-yo"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLGYtGDVgeYmE"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLRcy4yXnhGEg"
+    },
+    {
+      "date": "2026-11-05",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLJZnpkrwe3js"
+    },
+    {
+      "date": "2026-11-04",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLPL29KH_NdH8"
+    },
+    {
+      "date": "2026-11-03",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLEt91Pl_6veE"
+    },
+    {
+      "date": "2026-11-02",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLQFn2ZqnZscE"
+    },
+    {
+      "date": "2026-10-30",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLVxofyPlf-GA"
+    },
+    {
+      "date": "2026-10-29",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLWw5Ee3GVuKU"
+    },
+    {
+      "date": "2026-10-28",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLb6L1GOkDnkI"
+    },
+    {
+      "date": "2026-10-27",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLWmt82aB0A2M"
+    },
+    {
+      "date": "2026-10-26",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLEXo1Of_pe1Q"
+    },
+    {
+      "date": "2026-10-23",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLPiRR7Uy4Oow"
+    },
+    {
+      "date": "2026-10-22",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLKIDmTBoPlcc"
+    },
+    {
+      "date": "2026-10-21",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLKXs9hOHm3Gs"
+    },
+    {
+      "date": "2026-10-20",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLSfRtrUKAIls"
+    },
+    {
+      "date": "2026-10-19",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLdxF6WQ4-v3I"
+    },
+    {
+      "date": "2026-10-16",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLNVT0S-0OePg"
+    },
+    {
+      "date": "2026-10-15",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLNgzTEflD7HY"
+    },
+    {
+      "date": "2026-10-14",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLBBz5LwSni9s"
+    },
+    {
+      "date": "2026-10-13",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLPV-Tki7LpfE"
+    },
+    {
+      "date": "2026-10-12",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLIw07zlfs19M"
+    },
+    {
+      "date": "2026-10-09",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLYdPNNGr5OAM"
+    },
+    {
+      "date": "2026-10-08",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLE-OTlp7cx-U"
+    },
+    {
+      "date": "2026-10-07",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLPOZegZjoIvk"
+    },
+    {
+      "date": "2026-10-06",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLcVEkX6aJbyo"
+    },
+    {
+      "date": "2026-10-05",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLVQgkJQdS1No"
+    },
+    {
+      "date": "2026-10-02",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLeWe3Edb0jdc"
+    },
+    {
+      "date": "2026-10-01",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLXPmTR6yCxJ4"
+    },
+    {
+      "date": "2026-09-30",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLNSur8XQEkzU"
+    },
+    {
+      "date": "2026-09-29",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLTE_IrNh4-xc"
+    },
+    {
+      "date": "2026-09-28",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLGiWMRsPPGao"
+    },
+    {
+      "date": "2026-09-25",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLUaphMu7tUcg"
+    },
+    {
+      "date": "2026-09-24",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLCGIIWwF912Q"
+    },
+    {
+      "date": "2026-09-23",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLImsXbkgz4pQ"
+    },
+    {
+      "date": "2026-09-22",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLCk5qf28VFWA"
+    },
+    {
+      "date": "2026-09-21",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLMD3e84KoAQo"
+    },
+    {
+      "date": "2026-09-18",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLc6uRN7IUvW8"
+    },
+    {
+      "date": "2026-09-17",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLAxKIK_BF6n8"
+    },
+    {
+      "date": "2026-09-16",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLMQMTnS0NbzY"
+    },
+    {
+      "date": "2026-09-15",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLOsVMtzZPQUs"
+    },
+    {
+      "date": "2026-09-14",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLZgYrXsOoXew"
+    },
+    {
+      "date": "2026-09-11",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLYfuxJrT2YbI"
+    },
+    {
+      "date": "2026-09-10",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLGvJcLRwBZoo"
+    },
+    {
+      "date": "2026-09-09",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLdJ8vVVEHCNc"
+    },
+    {
+      "date": "2026-09-08",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLesiU-y-DISE"
+    },
+    {
+      "date": "2026-09-04",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLbp8eHPfjQFY"
+    },
+    {
+      "date": "2026-09-03",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLegiYLfLfbcs"
+    },
+    {
+      "date": "2026-09-02",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLUv7WgJAzcTc"
+    },
+    {
+      "date": "2026-09-01",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLPMMhQO-xJJc"
     }
   ]
 }

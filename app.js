@@ -1,4 +1,4 @@
-import { dateRange, recentItems } from './data.mjs';
+import { dateRange, recentItems, rangeTitle } from './data.mjs?v=20261219';
 
 const $ = selector => document.querySelector(selector);
 const PIN_HASH = '54a91e5d887479bc41beae6f297e3e412407a03742d5e7127456a3062b86ef43';
@@ -15,6 +15,7 @@ function storageRemove(name, key) { try { window[name].removeItem(key); } catch 
 
 function render(payload) {
   const now = new Date(), items = recentItems(payload, now), range = dateRange(now);
+  $('#collection-title').textContent = rangeTitle(now);
   $('#range').textContent = `${shortDate(range.from)} — ${shortDate(range.to)}`;
   $('#count').textContent = String(items.length).padStart(2, '0');
   const key = JSON.stringify([range, items]);
@@ -34,7 +35,7 @@ function render(payload) {
   if (!items.length) {
     const empty = document.createElement('p');
     empty.className = 'empty';
-    empty.textContent = '최근 30일에 등록된 수업이 없어요.';
+    empty.textContent = '해당 기간에 등록된 수업이 없어요.';
     fragment.append(empty);
   }
   $('#list').replaceChildren(fragment);

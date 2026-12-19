@@ -9,5 +9,5 @@ const items = mergeFeed(previous, incoming);
 if (JSON.stringify(items) === JSON.stringify(previous.items)) console.log('No playlist changes.');
 else {
   await writeFile('playlists.json', JSON.stringify({ room: 'm112', updatedAtUtc: new Date().toISOString(), items }, null, 2) + '\n');
-  console.log(`Updated ${items.length} playlists in the current 30-day window.`);
+  console.log(`Updated ${items.length} playlists in the current archive window.`);
 }

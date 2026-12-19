@@ -3,8 +3,16 @@ const DAY = 86_400_000;
 
 export function dateRange(now = new Date()) {
   const today = new Date(+now + 9 * 3_600_000).toISOString().slice(0, 10);
+  if (today >= '2026-12-01' && today <= '2026-12-31') {
+    return { from: '2026-09-01', to: today };
+  }
   const from = new Date(Date.parse(today + 'T00:00:00Z') - 29 * DAY).toISOString().slice(0, 10);
   return { from, to: today };
+}
+
+export function rangeTitle(now = new Date()) {
+  const today = dateRange(now).to;
+  return today >= '2026-12-01' && today <= '2026-12-31' ? '2학기 전체' : '최근 30일';
 }
 
 export function recentItems(payload, now = new Date()) {
