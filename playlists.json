@@ -1,7 +1,12 @@
 {
   "room": "m112",
-  "updatedAtUtc": "2026-12-19T06:21:23.239Z",
+  "updatedAtUtc": "2026-12-20T18:21:23.665Z",
   "items": [
+    {
+      "date": "2026-12-21",
+      "status": "ready",
+      "url": "https://www.youtube.com/playlist?list=PLNN5qN4oTN1c"
+    },
     {
       "date": "2026-12-18",
       "status": "ready",
